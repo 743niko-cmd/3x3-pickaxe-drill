@@ -1,0 +1,68 @@
+name: Bug report
+description: Report a problem with 3x3 Pickaxe (Drill).
+title: "[Bug]: "
+labels: []
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Before submitting, please check whether the issue has already been reported.
+  - type: input
+    id: minecraft-version
+    attributes:
+      label: Minecraft version
+      placeholder: "26.4.1"
+    validations:
+      required: true
+  - type: input
+    id: mod-version
+    attributes:
+      label: 3x3 Pickaxe (Drill) version
+      placeholder: "e.g. 1.0.0"
+    validations:
+      required: true
+  - type: input
+    id: loader
+    attributes:
+      label: Mod loader and version
+      placeholder: "Fabric Loader version"
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Describe the bug
+      description: Explain what happened.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. ...
+        2. ...
+        3. ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behaviour
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs or crash report
+      description: Paste relevant logs or add a link to a crash report. Remove personal information first.
+      render: text
+    validations:
+      required: false
+  - type: textarea
+    id: extra
+    attributes:
+      label: Additional context
+      description: Screenshots or other information that may help.
+    validations:
+      required: false
