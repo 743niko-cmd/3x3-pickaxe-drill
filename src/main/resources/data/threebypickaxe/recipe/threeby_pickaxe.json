@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "DND",
+    "APA",
+    "DAD"
+  ],
+  "key": {
+    "D": "minecraft:diamond_block",
+    "N": "minecraft:nether_star",
+    "A": "minecraft:amethyst_shard",
+    "P": "minecraft:netherite_pickaxe"
+  },
+  "result": {
+    "id": "threebypickaxe:threeby_pickaxe",
+    "count": 1,
+    "components": {
+      "minecraft:item_name": {
+        "translate": "item.threebypickaxe.threeby_pickaxe",
+        "color": "#55FFFF"
+      },
+      "minecraft:enchantments": {
+        "minecraft:efficiency": 5,
+        "minecraft:mending": 1,
+        "minecraft:unbreaking": 3
+      }
+    }
+  }
+}

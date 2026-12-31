@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "threebypickaxe",
+  "version": "${version}",
+  "name": "3x3 Drill",
+  "description": "A powerful 3x3 mining pickaxe mod.",
+  "authors": [
+    "Relaxoo"
+  ],
+  "license": "CC0-1.0",
+  "icon": "assets/threebypickaxe/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "de.relaxoo.threebypickaxe.ThreeX3Drill"
+    ],
+    "fabric-datagen": [
+      "de.relaxoo.threebypickaxe.ThreeX3DrillDataGenerator"
+    ]
+  },
+  "mixins": [
+    "threebypickaxe.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.4.1",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

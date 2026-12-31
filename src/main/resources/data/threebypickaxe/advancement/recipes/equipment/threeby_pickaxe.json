@@ -1,0 +1,19 @@
+{
+  "criteria": {
+    "has_netherite_pickaxe": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:netherite_pickaxe"
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "recipes": [
+      "threebypickaxe:threeby_pickaxe"
+    ]
+  }
+}
