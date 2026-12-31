@@ -1,47 +1,34 @@
-# 3x3 Pickaxe (Drill)
+# 3x3 Pickaxe
 
-A Fabric mod for Minecraft 26.4.1 that adds a custom pickaxe capable of mining a 3×3 area in a single action.
+3x3 Pickaxe (Drill) adds a custom pickaxe that allows you to mine a 3×3 area with a single action.
+
+Instead of breaking each block individually, the drill mines multiple blocks at once, making large-scale mining faster and more convenient while keeping the familiar Minecraft mining experience.
 
 ## Features
 
-- Mines a 3×3 area in one action.
-- Supports Fortune across the mining area.
-- Supports Silk Touch across the mining area.
-- Keeps vanilla block-breaking sounds.
-- The drill is unbreakable and does not lose durability.
+- **3×3 Mining:** Breaks up to 9 blocks in a single action.
+- **Fortune Support:** Fortune enchantments apply to all mined blocks.
+- **Silk Touch Support:** Silk Touch works across the entire mining area.
+- **Vanilla Sounds:** Keeps the original Minecraft block-breaking sounds.
+- **Unbreakable:** The drill does not lose durability.
 
-## Crafting
+## Crafting Recipe
 
-The drill is crafted with:
+The drill can be crafted using:
 
-- 5 Diamond Blocks
-- 1 Nether Star
-- 3 Amethyst Shards
-- 1 Netherite Pickaxe
+![3x3 Pickaxe Crafting Recipe](https://cdn.modrinth.com/data/cached_images/0c012a55f6d33ff40adf2e6a86bae5d239f1122a.png)
 
 The recipe is unlocked when you obtain a Netherite Pickaxe.
+The Drill comes with the: Mending, Unbreaking 3 and Efficiency 5 Enchantment Silktouch and Fortune 1/2/3 can be applied
 
-## Requirements
+## Compatibility
 
 - Minecraft 26.4.1
 - Fabric Loader
 - Fabric API
 
-## Issues and feedback
+**Note:** Multiplayer compatibility has not been tested.
 
-Found a bug or have a suggestion? Please open an issue in the [issue tracker](https://github.com/743niko-cmd/3x3-pickaxe-drill/issues).
+## Discord Community
 
-## Project links
-
-- [Modrinth](https://modrinth.com/)
-- [Source code](https://github.com/743niko-cmd/3x3-pickaxe-drill)
-
-## Development
-
-This project uses Gradle. To build the mod locally, run:
-
-```powershell
-.\gradlew.bat build
-```
-
-The built JAR is generated in `build/libs/`.
+Our Discord server is currently being set up. Stay Tuned!
